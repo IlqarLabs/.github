@@ -1,16 +1,11 @@
-# Ilqar Labs — ایلقار لبز
+🚀 IlqarLabs | Software Engineering & Digital Innovation
 
-**Telegram & Rubika Bots · Android Apps**
+Building innovative digital solutions through code.
 
-طراحی انواع ربات‌های تلگرام و روبیکا | طراحی انواع نرم‌افزارهای اندروید
+💻 Desktop & Mobile Applications
+🤖 Telegram & Platform Bots
+🌐 Web Applications & Digital Platforms
+🧠 AI Integration & Smart Automation
+⚙️ Software Development & Engineering
 
-## What we build
-
-- **Telegram bots** — ربات‌های تلگرام
-- **Rubika bots** — ربات‌های روبیکا
-- **Android apps** — نرم‌افزارهای اندروید
-
-## Contact
-
-- Telegram: [@Ilqarlabs](https://t.me/Ilqarlabs)
-- Email: javad.rashidi.1995@gmail.com
+Turning Ideas Into Technology.
