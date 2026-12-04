@@ -1,11 +1,10 @@
-🚀 IlqarLabs | Software Engineering & Digital Innovation
+🚀 IlqarLabs | Software Development
 
-Building innovative digital solutions through code.
+طراحی و برنامه‌نویسی انواع ربات تلگرام، ربات بله و روبیکا
+طراحی و توسعه اپلیکیشن اندروید (Android App Development)
+ساخت ربات‌های هوشمند، ربات‌های خدماتی و اتوماسیون
+توسعه نرم‌افزارهای اختصاصی و ابزارهای کاربردی
 
-💻 Desktop & Mobile Applications
-🤖 Telegram & Platform Bots
-🌐 Web Applications & Digital Platforms
-🧠 AI Integration & Smart Automation
-⚙️ Software Development & Engineering
+Telegram Bot Development | Bale Bot | Rubika Bot | Android App Development | Custom Software
 
-Turning Ideas Into Technology.
+💡 Turning Ideas Into Digital Solutions.
