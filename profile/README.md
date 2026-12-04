@@ -1,14 +1,14 @@
 # Ilqar Labs — ایلقار لبز
 
-**Software Studio · Telegram Bots · Apps · Local Platforms**
+**Telegram & Rubika Bots · Android Apps**
 
-استودیو طراحی نرم‌افزار — ربات‌های تلگرام، اپلیکیشن و پلتفرم‌های داخلی.
+طراحی انواع ربات‌های تلگرام و روبیکا | طراحی انواع نرم‌افزارهای اندروید
 
 ## What we build
 
 - **Telegram bots** — ربات‌های تلگرام
-- **Apps** — اپلیکیشن‌های اندروید و آیفون
-- **Local platforms** — پلتفرم‌های داخلی
+- **Rubika bots** — ربات‌های روبیکا
+- **Android apps** — نرم‌افزارهای اندروید
 
 ## Contact
 
